@@ -1,3 +1,4 @@
+```bash
 root@k8s-node1:~# ls
 read-rbac.sh  snap  write-rbac.sh
 root@k8s-node1:~# bash read-rbac.sh
